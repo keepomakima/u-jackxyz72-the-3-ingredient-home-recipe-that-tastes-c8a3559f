@@ -25,6 +25,10 @@ Stdlib-only (os, sys); no network; deterministic.
 import os
 import sys
 
+# Sear technique: tearing exposes rough edges that brown deeply, and
+# leaving the mushrooms undisturbed lets a mahogany crust form instead
+# of steaming; the soy splash off the heat glazes without scorching.
+
 LINE = (
     "Tear mushrooms, sear undisturbed in butter 4 minutes until "
     "mahogany, splash soy sauce off the heat: meaty, glossy, "
